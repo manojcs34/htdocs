@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Manoj Kumar Nayak | Full Stack Developer</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header>
+    <nav class="navbar">
+      <h1 class="logo">MySite</h1>
+      <ul class="nav-links">
+        <li><a href="#">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <script>
+  function toggleDetails() {
+    const details = document.getElementById("personal-details");
+    const button = document.getElementById("toggle-btn");
+
+    if (details.classList.contains("hidden")) {
+      details.classList.remove("hidden");
+      button.textContent = "🙈 Hide Personal Info";
+    } else {
+      details.classList.add("hidden");
+      button.textContent = "👁️ Show Personal Info";
+    }
+  }
+</script>
+
+  <!-- PERSONAL INFO SECTION -->
+  
+<<section class="personal-info-bar">
+  <button onclick="toggleDetails()" class="btn toggle-btn" id="toggle-btn">👁️ Show Personal Info</button>
+
+  <div id="personal-details" class="hidden">
+    <div class="info-container">
+      <div class="info-left">
+        <h1>MANOJ KUMAR NAYAK</h1>
+        <p class="title">Full Stack Developer | UI/UX Designer</p>
+        <p><strong>📍 Location:</strong> ODISHA, INDIA</p>
+        <p><strong>📧 Email:</strong> <a href="mailto:nayakmanoj9095@gmail.com">nayakmanoj9095@gmail.com</a></p>
+        <p><strong>📞 Phone:</strong> +1 234 567 890</p>
+      </div>
+      <div class="info-right">
+        <a href="your-cv-link.pdf" class="btn" download>📄 Download CV</a>
+        <div class="socials">
+          <a href="https://linkedin.com/in/yourprofile" target="_blank" title="LinkedIn">🔗</a>
+          <a href="https://github.com/yourprofile" target="_blank" title="GitHub">💻</a>
+          <a href="https://twitter.com/yourprofile" target="_blank" title="Twitter">🐦</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+  <!-- HERO SECTION -->
+  <section class="hero">
+    <div class="hero-content">
+      <h2>Welcome to Manoj's World</h2>
+      <p>A modern, responsive webpage built using HTML and CSS.</p>
+      <a href="#services" class="btn primary">Learn More</a>
+    </div>
+  </section>
+
+  <!-- SERVICES / FEATURES -->
+  <section class="features" id="services">
+    <h2>Our Core Features</h2>
+    <div class="card-container">
+      <div class="card feature-card">
+        <div class="icon" title="Speed matters!">⚡</div>
+        <h3>Fast</h3>
+        <p class="feature-description">Our service is quick and efficient, delivering results in record time.</p>
+        <button class="read-more-btn">Read more</button>
+        <p class="more-info hidden">We use advanced caching, CDN optimization, and serverless functions to ensure blazing-fast performance worldwide.</p>
+      </div>
+
+      <div class="card">
+        <h3>Responsive</h3>
+        <p>Designed to look great on all devices.</p>
+      </div>
+
+      <div class="card">
+        <h3>Secure</h3>
+        <p>Your data is protected with enterprise-grade security.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section class="testimonials">
+    <h2>What Clients Say</h2>
+    <div class="testimonial-cards">
+      <div class="testimonial">
+        <p>"Amazing service and great support!"</p>
+        <h4>- Alex</h4>
+      </div>
+      <div class="testimonial">
+        <p>"Highly recommended for quick delivery."</p>
+        <h4>- Maria</h4>
+      </div>
+    </div>
+  </section>
+
+  <!-- GALLERY -->
+  <section class="gallery">
+    <h2>Gallery</h2>
+    <div class="gallery-grid">
+      <img src="https://via.placeholder.com/300" alt="Sample 1">
+      <img src="https://via.placeholder.com/300" alt="Sample 2">
+      <img src="https://via.placeholder.com/300" alt="Sample 3">
+      <img src="https://via.placeholder.com/300" alt="Sample 4">
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact" id="contact">
+    <h2>Contact Me</h2>
+    <form action="#" method="post" class="contact-form">
+      <input type="text" name="name" placeholder="Your Name" required />
+      <input type="email" name="email" placeholder="Your Email" required />
+      <textarea name="message" rows="5" placeholder="Your Message" required></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>&copy; 2025 MySite. All rights reserved.</p>
+  </footer>
+
+  <!-- Optional JavaScript -->
+  <script>
+    // Toggle Read More in Feature Card
+    document.querySelectorAll('.read-more-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const moreInfo = btn.nextElementSibling;
+        moreInfo.classList.toggle('hidden');
+        btn.textContent = moreInfo.classList.contains('hidden') ? 'Read more' : 'Show less';
+      });
+    });
+  </script>
+</body>
+</html>
+<script>
+  function toggleDetails() {
+    const info = document.getElementById('personal-details');
+    info.style.display = (info.style.display === 'none') ? 'block' : 'none';
+  }
+</script>
